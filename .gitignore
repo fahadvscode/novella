@@ -1,0 +1,23 @@
+# v0 runtime files (should only exist in preview, not in git)
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+
+# Dependencies & build
+node_modules/
+.next/
+out/
+
+# Secrets & local env (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vercel (includes local OIDC tokens)
+.vercel/
+
+# OS & editor
+.DS_Store
+*.log

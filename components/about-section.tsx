@@ -39,16 +39,15 @@ export function AboutSection() {
             <span className="text-balance">New detached homes where every family finds their story</span>
           </h2>
           <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Novella is a new collection of 38&apos;, 41&apos;, and
-            50&apos; single-detached preconstruction homes by Greenpark Group,
-            located near Lisgar Drive and Doug Leavens Boulevard in Meadowvale,
-            Mississauga. Part of a
-            master-planned community with 100+ homes, Novella offers spacious
-            2-storey designs from approximately 2,105 to 3,748 sq ft, with
-            estimated occupancy in 2027. Meadowvale is one of Mississauga&apos;s most
-            family-friendly areas — close to top-rated schools, Osprey Marsh trails,
-            Meadowvale GO Station, Highways 401, 403, and 407, Erin Mills Town
-            Centre, and Credit Valley Hospital.
+            <strong>Novella by Greenpark Group</strong> is a now-selling collection
+            of 38&apos;, 41&apos;, and 50&apos; single-detached preconstruction
+            homes at Lisgar Drive and Doug Leavens Boulevard in Meadowvale,
+            Mississauga. The master-planned community includes 100+ two-storey
+            homes — Fulton, Garnet, and Estate model lines — from approximately
+            2,105 to 3,748 sq ft, with estimated occupancy in 2027 and pricing
+            from about $1,399,990. Meadowvale offers rare new detached supply in an
+            established neighbourhood with GO transit, top schools, Osprey Marsh,
+            and quick highway access to the wider GTA.
           </p>
         </div>
 

@@ -9,6 +9,7 @@ import { DocumentsSection } from "@/components/documents-section"
 import { ReasonsToInvestSection } from "@/components/reasons-to-invest-section"
 import { LocationSection } from "@/components/location-section"
 import { GreenparkSection } from "@/components/greenpark-section"
+import { MeadowvaleGuideSection } from "@/components/meadowvale-guide-section"
 import { FaqSection } from "@/components/faq-section"
 import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
@@ -26,6 +27,7 @@ export default function Page() {
         <DocumentsSection />
         <ReasonsToInvestSection />
         <LocationSection />
+        <MeadowvaleGuideSection />
         <GreenparkSection />
         <FaqSection />
         <SeoContentSection />

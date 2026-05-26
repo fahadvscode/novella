@@ -40,10 +40,10 @@ export function HeroSection() {
             Preconstruction Homes in Meadowvale, Mississauga
           </span>
           <h1 className="font-serif text-4xl font-bold leading-tight tracking-tight text-primary-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-            <span className="text-balance">Novella</span>
+            <span className="text-balance">Novella Mississauga</span>
             <br />
             <span className="text-balance text-2xl font-normal italic sm:text-3xl md:text-4xl">
-              New 38&apos;, 41&apos; & 50&apos; Detached Homes ON SALE NOW IN Mississauga!
+              Preconstruction 38&apos;, 41&apos; & 50&apos; detached homes in Meadowvale
             </span>
           </h1>
           <p className="max-w-lg text-2xl font-semibold text-primary-foreground sm:text-3xl">

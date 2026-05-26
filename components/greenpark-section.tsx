@@ -58,9 +58,12 @@ export function GreenparkSection() {
           </h2>
           <p className="mt-6 text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
             {BUILDER.name} is the builder and developer behind Novella — not
-            affiliated with this website. Below is general background on the
-            developer for buyers researching new detached homes in Meadowvale,
-            Mississauga.
+            affiliated with this website. Founded in 1967 by Carlo Baldassarra,
+            Greenpark has grown from three single-family homes to one of
+            Ontario&apos;s largest builders, with 84,000+ homes across the GTA in
+            townhomes, semis, detached communities, and condominiums. Novella
+            Singles in Meadowvale reflects their focus on master-planned,
+            family-oriented neighbourhoods.
           </p>
         </div>
 

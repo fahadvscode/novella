@@ -11,6 +11,7 @@ const navLinks = [
   { label: "Documents", href: "#documents" },
   { label: "Invest", href: "#reasons-to-invest" },
   { label: "Location", href: "#location" },
+  { label: "Guide", href: "#meadowvale-guide" },
   { label: "Developer", href: "#builder" },
   { label: "FAQ", href: "#faq" },
 ]

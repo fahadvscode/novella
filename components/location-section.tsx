@@ -40,12 +40,14 @@ export function LocationSection() {
               <span className="text-balance">Prime Meadowvale, Mississauga location</span>
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Situated at Lisgar Dr. {"&"} Doug Leavens Blvd, Novella places you
-              in the heart of one of {"Mississauga's"} most established and
-              desirable family neighbourhoods. Enjoy the ideal balance of
-              suburban tranquility and Greater Toronto Area connectivity that
-              makes Meadowvale one of the most sought-after communities in
-              Ontario.
+              Situated at <strong>Lisgar Dr. & Doug Leavens Blvd</strong> (L5N
+              7P4 area), Novella places you in one of Mississauga&apos;s most
+              established family neighbourhoods. Lisgar GO and Meadowvale GO
+              stations, St. Julia Catholic Elementary, Mississauga Secondary,
+              Osprey Marsh, Erin Mills Town Centre, and Highways 401/403/407 are
+              all within minutes — the balance of suburban calm and GTA
+              connectivity buyers search for when comparing new homes in Peel
+              Region.
             </p>
 
             <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">

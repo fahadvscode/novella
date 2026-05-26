@@ -60,6 +60,12 @@ export function Footer() {
                 Location
               </a>
               <a
+                href="#meadowvale-guide"
+                className="text-sm text-muted-foreground transition-colors hover:text-primary"
+              >
+                Guide
+              </a>
+              <a
                 href="#faq"
                 className="text-sm text-muted-foreground transition-colors hover:text-primary"
               >

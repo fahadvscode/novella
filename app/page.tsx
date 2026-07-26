@@ -1,5 +1,4 @@
 import { Header } from "@/components/header"
-import { SiteDisclaimer } from "@/components/site-disclaimer"
 import { SeoContentSection } from "@/components/seo-content-section"
 import { HeroSection } from "@/components/hero-section"
 import { AboutSection } from "@/components/about-section"
@@ -18,7 +17,6 @@ export default function Page() {
   return (
     <>
       <Header />
-      <SiteDisclaimer variant="banner" />
       <main>
         <HeroSection />
         <AboutSection />
